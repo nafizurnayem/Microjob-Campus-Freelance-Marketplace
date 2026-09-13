@@ -52,35 +52,7 @@ include "header.php";
     </form>
 </div>
 
-<div class="col-half">
-    <div class="card">
-        <h3>Demo accounts</h3>
-        <p class="muted"></p>
-        <table>
-            <tr>
-                <th>Role</th>
-                <th>Email</th>
-                <th>Password</th>
-            </tr>
-            <tr>
-                <td>Student</td>
-                <td>nafiz@student.test</td>
-                <td>nafiz123</td>
-            </tr>
-            <tr>
-                <td>Client</td>
-                <td>karim@faculty.test</td>
-                <td>karim123</td>
-            </tr>
-            <tr>
-                <td>Admin</td>
-                <td>admin@microjob.test</td>
-                <td>admin123</td>
-            </tr>
-        </table>
-    </div>
-</div>
-<div class="clear"></div>
+
 
 <script src="<?php echo BASE_URL; ?>/Student/View/assets/validate.js"></script>
 
