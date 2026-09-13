@@ -5,7 +5,12 @@ date_default_timezone_set("Asia/Dhaka");
 
 define("SITE_NAME", "MicroJob for Students");
 define("CURRENCY", "BDT");
-define("BASE_URL", "/Webtech-Summer-2025-26/final/Project");
+// Auto-detect project root so it works in any folder / any machine.
+$_baseDir = str_replace("\\", "/", dirname(__FILE__));          // e.g. C:/xampp/htdocs/MyProject/Model
+$_docRoot = str_replace("\\", "/", $_SERVER['DOCUMENT_ROOT']);  // e.g. C:/xampp/htdocs
+$_baseUrl = str_replace($_docRoot, "", $_baseDir);              // e.g. /MyProject/Model
+$_baseUrl = dirname($_baseUrl);                                 // e.g. /MyProject
+define("BASE_URL", rtrim($_baseUrl, "/"));
 
 define("DB_HOST", "localhost");
 define("DB_USER", "root");
